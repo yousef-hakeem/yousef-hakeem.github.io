@@ -104,6 +104,7 @@
   }
 
   function open(id, fromHistory, opts) {
+    if (S.order.indexOf(id) < 0) return; // hidden projects stay closed
     if (!S.meta[id]) return;
     if (!root) build();
     lastFocus = document.activeElement;
@@ -332,7 +333,7 @@
   });
   window.addEventListener('load', function () {
     var h = location.hash.slice(1);
-    if (h && S.meta[h]) {
+    if (h && S.meta[h] && S.order.indexOf(h) > -1) {
       history.replaceState(null, '', location.pathname + location.search);
       open(h);
     }
