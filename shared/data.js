@@ -5,8 +5,8 @@ window.SITE = {
   whatsapp: 'https://wa.me/966590700541',
   email: 'yousef.z.hakeem@gmail.com',
   linkedin: 'https://www.linkedin.com/in/yousef-hakeem-b09663279/',
-  cv: 'Yousef_Hakeem_CV.pdf?v=20261216d',
-  cvIT: 'Yousef_Hakeem_CV_IT.pdf?v=20261216d',
+  cv: 'Yousef_Hakeem_CV.pdf?v=20261216e',
+  cvIT: 'Yousef_Hakeem_CV_IT.pdf?v=20261216e',
 
   order: ['scrapbid', 'studybuddy', 'qurrat', 'nusuk', 'mister', 'mindwell'],
   meta: {
@@ -87,7 +87,7 @@ window.SITE = {
       tools: ['تفاعل الإنسان مع الحاسب', 'بحث المستخدم', 'قابلية الاستخدام', 'النماذج الأولية', 'أنظمة التصميم', 'تقنية المعلومات', 'إدارة الأنظمة', 'SAP ABAP', 'Figma', 'Adobe XD', 'HTML / CSS', 'JavaScript', 'Flutter', 'PostgreSQL', 'Firebase'],
       timelineLabel: 'التعليم والخبرة',
       timeline: [
-        { kind: 'work', title: 'قائد تقني', org: 'جمعية قرة عين · الدمام', date: 'يناير – أغسطس 2026', desc: 'بنيت نظام الجمعية كاملاً من الصفر: الموقع والخادم ولوحة تحكم عربية لإدارة المحتوى، وسلّمته وحدي لفريق غير تقني يدير المحتوى بنفسه.' },
+        { kind: 'work', title: 'قائد تقني', org: 'جمعية قرة عين', date: 'يناير – أغسطس 2026', desc: 'بنيت نظام الجمعية كاملاً من الصفر: الموقع والخادم ولوحة تحكم عربية لإدارة المحتوى، وسلّمته وحدي لفريق غير تقني يدير المحتوى بنفسه.' },
         { kind: 'work', title: 'متدرب تقنية معلومات (تدريب تعاوني)', org: 'شركة أميانتيت العربية السعودية', date: 'مارس – يوليو 2025', desc: 'تدريب في إدارة الأنظمة: إدارة الخوادم وحسابات المستخدمين وتشخيص مشاكل الأنظمة والشبكات، مع تجربة عملية في تطوير SAP ABAP.' },
         { kind: 'edu', title: 'معسكر تصميم تجربة وواجهة المستخدم (UI/UX)', org: 'أكاديمية طويق', date: '2026 · المرحلة الأخيرة', desc: 'معسكر مكثّف وتطبيقي في بحث المستخدم والمخططات الهيكلية والنماذج عالية الدقة في Figma.' },
         { kind: 'edu', title: 'بكالوريوس تفاعل الإنسان مع الحاسب (HCI)', org: 'جامعة أم القرى · قسم هندسة البرمجيات', date: '2026', desc: 'تصميم الواجهات وقابلية الاستخدام وعلم النفس المعرفي للمستخدم، على أساس من هندسة البرمجيات.' }
@@ -97,7 +97,7 @@ window.SITE = {
       contactP: 'عندك مشروع أو فرصة عمل؟ يسعدني أسمع منك.',
       call: 'اتصال', whatsapp: 'واتساب', emailLbl: 'البريد', linkedin: 'لينكدإن',
       waAct: 'أرسل رسالة', liAct: 'عرض الحساب', dlAct: 'تحميل PDF', navCta: 'تواصل معي',
-      localTime: 'الدمام، المنطقة الشرقية',
+      localTime: 'السعودية',
       footer: '© ٢٠٢٦ يوسف حكيم',
       backTop: 'للأعلى',
       zoomHint: 'قرّب بإصبعين أو انقر مرتين · اسحب للتحريك',
@@ -171,7 +171,7 @@ window.SITE = {
       tools: ['Human-Computer Interaction', 'UX Research', 'Usability Testing', 'Prototyping', 'Design Systems', 'Information Technology', 'System Administration', 'SAP ABAP', 'Figma', 'Adobe XD', 'HTML / CSS', 'JavaScript', 'Flutter', 'PostgreSQL', 'Firebase'],
       timelineLabel: 'Education & experience',
       timeline: [
-        { kind: 'work', title: 'Technical Lead', org: 'Qoratayn Youth Association · Dammam', date: 'Jan – Aug 2026', desc: 'Built the association’s complete system from scratch — website, back end and an Arabic CMS dashboard — and delivered it single-handedly to non-technical staff who now manage content themselves.' },
+        { kind: 'work', title: 'Technical Lead', org: 'Qoratayn Youth Association', date: 'Jan – Aug 2026', desc: 'Built the association’s complete system from scratch — website, back end and an Arabic CMS dashboard — and delivered it single-handedly to non-technical staff who now manage content themselves.' },
         { kind: 'work', title: 'IT Trainee (Cooperative Training)', org: 'Saudi Arabian Amiantit Company', date: 'Mar – Jul 2025', desc: 'Trained in System Administration — managing servers and user accounts and troubleshooting system and network issues — with hands-on exposure to SAP ABAP development.' },
         { kind: 'edu', title: 'UI/UX Design Bootcamp', org: 'Tuwaiq Academy', date: '2026 · final stretch', desc: 'An intensive, hands-on bootcamp in UX research, wireframing and high-fidelity prototyping in Figma.' },
         { kind: 'edu', title: 'Bachelor of Human–Computer Interaction (HCI)', org: 'Umm Al-Qura University · Software Engineering Department', date: '2026', desc: 'Interface design, usability and user cognition, built on a software engineering foundation.' }
@@ -181,7 +181,7 @@ window.SITE = {
       contactP: 'Have a project or an opportunity? I’d love to hear from you.',
       call: 'Call', whatsapp: 'WhatsApp', emailLbl: 'Email', linkedin: 'LinkedIn',
       waAct: 'Send a message', liAct: 'View profile', dlAct: 'Download PDF', navCta: 'Get in touch',
-      localTime: 'Dammam, Eastern Province',
+      localTime: 'Saudi Arabia',
       footer: '© 2026 Yousef Hakeem',
       backTop: 'Back to top',
       zoomHint: 'Pinch or double-tap to zoom · drag to move',
