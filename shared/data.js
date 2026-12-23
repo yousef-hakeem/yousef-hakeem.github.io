@@ -8,10 +8,9 @@ window.SITE = {
   cv: 'Yousef_Hakeem_CV.pdf?v=20261216h',
   cvIT: 'Yousef_Hakeem_CV_IT.pdf?v=20261216g',
 
-  // ScrapBid is hidden while its live site is down; put 'scrapbid' back at the front to restore it.
-  order: ['studybuddy', 'qurrat', 'nusuk', 'mister', 'mindwell'],
+  order: ['scrapbid', 'studybuddy', 'qurrat', 'nusuk', 'mister', 'mindwell'],
   meta: {
-    scrapbid:   { kind: 'web',   accent: '#c4561f', cover: { ar: [0], en: [0] }, coverStyle: 'plain', isNew: true, demo: 'https://www.scrapbid.net/' },
+    scrapbid:   { kind: 'web',   accent: '#c4561f', cover: { ar: [0], en: [0] }, coverStyle: 'plain', isNew: true }, // live site link removed while scrapbid.net is down; restore with demo: 'https://www.scrapbid.net/'
     studybuddy: { kind: 'web',   accent: '#6d5bd0', cover: { ar: [0], en: [1] } },
     qurrat:     { kind: 'web',   accent: '#1d6b5f', cover: { ar: [0], en: [0] } },
     nusuk:      { kind: 'watch', accent: '#c9a24a', cover: { ar: [1], en: [1] } },
@@ -25,7 +24,7 @@ window.SITE = {
       brand: 'يوسف حكيم',
       nav: { work: 'الأعمال', about: 'نبذة', experience: 'الخبرة', skills: 'المهارات', process: 'المنهجية', contact: 'تواصل' },
       lead: {
-        work: 'خمسة مشاريع مختارة على الويب والجوال وApple Watch. قلّب الشاشات هنا مباشرة، أو افتح المشروع لترى دوري وما قمت به.',
+        work: 'ستة مشاريع مختارة على الويب والجوال وApple Watch. قلّب الشاشات هنا مباشرة، أو افتح المشروع لترى دوري وما قمت به.',
         about: 'مصمم UI/UX ومتخصص تقنية معلومات — أصمّم للمستخدم الحقيقي وأبني ما أصمّمه.',
         experience: 'أين طبّقت التصميم والهندسة في جهات حقيقية، وما درسته.',
         skills: 'البحث والتصميم والتطوير وتقنية المعلومات — الأدوات التي أعمل بها.',
@@ -49,7 +48,7 @@ window.SITE = {
       aboutP: 'أعمل عبر دورة كاملة: من البحث والنماذج الأوّلية إلى التصميم البصري والبرمجة والإطلاق — ومعها خبرة عملية في تقنية المعلومات وإدارة الخوادم وحسابات المستخدمين والشبكات.',
       quote: 'البساطة ليست غياب التفاصيل، بل وضوح المقصد.',
       facts: [['الجامعة', 'جامعة أم القرى'], ['التخصص', 'تفاعل الإنسان مع الحاسب'], ['المجال', 'UI/UX · تقنية المعلومات'], ['اللغات', 'العربية · English']],
-      stats: [['5', 'مشاريع مختارة'], ['45+', 'شاشة مصمّمة'], ['3', 'منصّات: ويب · جوال · ساعة']],
+      stats: [['6', 'مشاريع مختارة'], ['65+', 'شاشة مصمّمة'], ['3', 'منصّات: ويب · جوال · ساعة']],
       workLabel: 'أعمال مختارة',
       workH: 'مشاريع صمّمتها من الفكرة إلى الشاشة الأخيرة.',
       viewCase: 'تصفّح الشاشات', screens: 'شاشة', nextProject: 'المشروع التالي',
@@ -109,7 +108,7 @@ window.SITE = {
       brand: 'Yousef Hakeem',
       nav: { work: 'Work', about: 'About', experience: 'Experience', skills: 'Skills', process: 'Process', contact: 'Contact' },
       lead: {
-        work: 'Five selected projects across web, mobile and Apple Watch. Flip through the screens right here, or open a project to see my role and what I did.',
+        work: 'Six selected projects across web, mobile and Apple Watch. Flip through the screens right here, or open a project to see my role and what I did.',
         about: 'UI/UX designer and IT specialist — I design for real users and build what I design.',
         experience: 'Where I have applied design and engineering in real organisations, and what I studied.',
         skills: 'Research, design, development and information technology — the toolkit behind my work.',
@@ -133,7 +132,7 @@ window.SITE = {
       aboutP: 'I work across the full cycle — from research and prototyping to visual design, development and launch — backed by hands-on experience in information technology, servers, user accounts and networks.',
       quote: 'Simplicity isn’t the absence of detail — it’s clarity of intent.',
       facts: [['University', 'Umm Al-Qura University'], ['Specialty', 'Human–Computer Interaction'], ['Field', 'UI/UX · Information Technology'], ['Languages', 'Arabic · English']],
-      stats: [['5', 'Selected projects'], ['45+', 'Screens designed'], ['3', 'Platforms: web · mobile · watch']],
+      stats: [['6', 'Selected projects'], ['65+', 'Screens designed'], ['3', 'Platforms: web · mobile · watch']],
       workLabel: 'Selected work',
       workH: 'Projects I designed from first idea to final screen.',
       viewCase: 'Browse screens', screens: 'screens', nextProject: 'Next project',

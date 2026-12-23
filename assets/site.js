@@ -44,9 +44,9 @@
   // A mirrored composition: web / phone / small phone down each side, clear of the nav bar and the name.
   var FLOAT = []; // the desktop hero stays clean: name, role, intro, actions
   // Fanned phone screens under the hero on small screens: [project, image index]
-  var DECK = [['mindwell', 2], ['mister', 0], ['mindwell', 5]];
+  var DECK = [['mindwell', 2], ['scrapbid', 13], ['mister', 0]];
   // Desktop hero gallery: a calm, symmetric line-up under the actions. [project, image index, slot, kind (w = web, p = phone)]
-  var GALLERY = [['mindwell', 2, 'lp', 'p'], ['qurrat', 0, 'l', 'w'], ['studybuddy', 1, 'c', 'w'], ['qurrat', 2, 'r', 'w'], ['mindwell', 0, 'rp', 'p']];
+  var GALLERY = [['mindwell', 2, 'lp', 'p'], ['studybuddy', 1, 'l', 'w'], ['scrapbid', 1, 'c', 'w'], ['qurrat', 0, 'r', 'w'], ['mindwell', 0, 'rp', 'p']];
 
   /* ---------- language + theme ---------- */
   function setLang(l) { document.documentElement.lang = l; document.documentElement.dir = S.t[l].dir; try { localStorage.setItem('yh-lang', l); } catch (e) {} }
