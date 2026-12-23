@@ -8,12 +8,14 @@ window.SITE = {
   cv: 'Yousef_Hakeem_CV.pdf?v=20261216h',
   cvIT: 'Yousef_Hakeem_CV_IT.pdf?v=20261216g',
 
-  order: ['scrapbid', 'studybuddy', 'qurrat', 'nusuk', 'mister', 'mindwell'],
+  // Nusuk is kept (data + media) but hidden; Wusool took its place.
+  order: ['scrapbid', 'studybuddy', 'qurrat', 'wusool', 'mister', 'mindwell'],
   meta: {
     scrapbid:   { kind: 'web',   accent: '#c4561f', cover: { ar: [0], en: [0] }, coverStyle: 'plain', isNew: true }, // live site link removed while scrapbid.net is down; restore with demo: 'https://www.scrapbid.net/'
     studybuddy: { kind: 'web',   accent: '#6d5bd0', cover: { ar: [0], en: [1] } },
     qurrat:     { kind: 'web',   accent: '#1d6b5f', cover: { ar: [0], en: [0] } },
     nusuk:      { kind: 'watch', accent: '#c9a24a', cover: { ar: [1], en: [1] } },
+    wusool:     { kind: 'phone', accent: '#0b7a75', cover: { ar: [3, 4, 9], en: [3, 4, 9] } },
     mister:     { kind: 'phone', accent: '#5b7cfa', cover: { ar: [0, 2, 4], en: [0, 2, 4] } },
     mindwell:   { kind: 'phone', accent: '#1f6b6e', cover: { ar: [1, 2, 3], en: [1, 2, 3] } }
   },
@@ -24,7 +26,7 @@ window.SITE = {
       brand: 'يوسف حكيم',
       nav: { work: 'الأعمال', about: 'نبذة', experience: 'الخبرة', skills: 'المهارات', process: 'المنهجية', contact: 'تواصل' },
       lead: {
-        work: 'ستة مشاريع مختارة على الويب والجوال وApple Watch. قلّب الشاشات هنا مباشرة، أو افتح المشروع لترى دوري وما قمت به.',
+        work: 'ستة مشاريع مختارة على الويب والجوال. قلّب الشاشات هنا مباشرة، أو افتح المشروع لترى دوري وما قمت به.',
         about: 'مصمم UI/UX ومتخصص تقنية معلومات — أصمّم للمستخدم الحقيقي وأبني ما أصمّمه.',
         experience: 'أين طبّقت التصميم والهندسة في جهات حقيقية، وما درسته.',
         skills: 'البحث والتصميم والتطوير وتقنية المعلومات — الأدوات التي أعمل بها.',
@@ -48,7 +50,7 @@ window.SITE = {
       aboutP: 'أعمل عبر دورة كاملة: من البحث والنماذج الأوّلية إلى التصميم البصري والبرمجة والإطلاق — ومعها خبرة عملية في تقنية المعلومات وإدارة الخوادم وحسابات المستخدمين والشبكات.',
       quote: 'البساطة ليست غياب التفاصيل، بل وضوح المقصد.',
       facts: [['الجامعة', 'جامعة أم القرى'], ['التخصص', 'تفاعل الإنسان مع الحاسب'], ['المجال', 'UI/UX · تقنية المعلومات'], ['اللغات', 'العربية · English']],
-      stats: [['6', 'مشاريع مختارة'], ['65+', 'شاشة مصمّمة'], ['3', 'منصّات: ويب · جوال · ساعة']],
+      stats: [['6', 'مشاريع مختارة'], ['70+', 'شاشة مصمّمة'], ['3', 'منصّات: ويب · جوال · لوحات تحكم']],
       workLabel: 'أعمال مختارة',
       workH: 'مشاريع صمّمتها من الفكرة إلى الشاشة الأخيرة.',
       viewCase: 'تصفّح الشاشات', screens: 'شاشة', nextProject: 'المشروع التالي',
@@ -57,6 +59,7 @@ window.SITE = {
         scrapbid: { title: 'سكراب بيد', sub: 'سوق مزادات الخردة والمعدات الصناعية', tag: 'منصّة مزادات · ويب + جوال + لوحة إدارة · UI/UX', desc: 'السوق السعودي لمزادات الخردة والمعدات الصناعية — يحوّل فائض المصانع إلى سيولة بمزاد شفاف. بائعون موثّقون بالسجل التجاري والهوية، مزايدة لحظية بعدّاد انتهاء، وبيع بسعر ثابت أو بمزاد، والتسجيل للمنشآت فقط بعد المراجعة والاعتماد. صمّمت التجربة كاملة: الواجهة وتصفّح المزادات وصفحة الإعلان والمزايدة، تسجيل المنشأة على خطوتين، لوحة البائع لإدارة القوائم والسومات وطلبات الشراء، ولوحة إدارة للتوثيق ومراجعة المحتوى والمستخدمين والإيرادات والتحليلات — بالعربية والإنجليزية، بوضعين فاتح وداكن، ونسخة للجوال.' },
         studybuddy: { title: 'StudyBuddy', sub: 'منصّة طلاب الجامعة', tag: 'مشروع تخرّج · ويب · UI/UX', desc: 'منصّة متكاملة لطلاب الجامعة تجمع المقرّرات والملاحظات واللقاءات ومساعداً ذكياً في نظام واحد، مع تتبّع المعدّل والتقدّم والشارات. صمّمت التجربة كاملة بالعربية والإنجليزية وبوضعين فاتح وداكن، مع تركيز على سهولة الاستخدام ووضوح المعلومات.' },
         qurrat: { title: 'جمعية قرة عين', sub: 'موقع جمعية + لوحة تحكم', tag: 'عمل لعميل · ويب + لوحة تحكم', desc: 'عمل حقيقي لجهة: موقع تعريفي متكامل لجمعية قرة عين للناشئين. صمّمت ونفّذت الواجهة الرئيسية و«من نحن» والبرامج ومواد الحوكمة ونموذج التواصل بهوية الجمعية الخضراء والذهبية — مع لوحة تحكم تمنح الإدارة تحكّماً كاملاً بالمحتوى دون أي برمجة.' },
+        wusool: { title: 'وصول', sub: 'فعاليات مدينتك، بإتاحة واضحة قبل الحجز', tag: 'أكاديمية طويق · تطبيق جوال · UI/UX', desc: 'تطبيق لاكتشاف الفعاليات وحجزها يضع الإتاحة في المقدّمة، وشعاره «كلنا نوصل». يحدّد المستخدم احتياجاته مرة واحدة — مدخل للكراسي المتحركة، وصف صوتي، لغة إشارة، مواقف قريبة وغيرها — فيرتّب له التطبيق الفعاليات المناسبة، ويعرض خدمات الإتاحة في كل فعالية بوضوح قبل أن يحجز. صمّمت التجربة كاملة: التعريف بالتطبيق وإعداد الاحتياجات، الرئيسية والاستكشاف والفلاتر، صفحة الفعالية، اختيار التذكرة والمقعد المخصّص والدفع، والتذكرة الرقمية — مع أداة «منير» للإتاحة داخل التطبيق، ووضع داكن كامل. مشروع Capstone ضمن معسكر UI/UX في أكاديمية طويق.' },
         nusuk: { title: 'نُسُك', sub: 'مرافق الحج والعمرة على Apple Watch', tag: 'مشروع مادة · Apple Watch · UI', desc: 'مرافق ذكي للرحلة الروحية على Apple Watch — يعدّ أشواط الطواف والسعي مع اهتزاز عند إكمال كل شوط، ويعرض أوقات الصلاة وخريطة الحرم والاتجاهات ومؤشرات الصحة وزرّ طوارئ. واجهة داكنة فاخرة بلمسة ذهبية تناسب شاشة الساعة.' },
         mister: { title: 'مستر', sub: 'مساعد دراسي ذكي', tag: 'مشروع شخصي · مساعد AI · قيد التطوير', desc: 'تطبيق تعليمي بمساعد ذكي لطلاب المدارس مع لوحة لولي الأمر. للطالب: محادثة مع «مستر» لكل مادة، ومكتبة، ومهام، ونقاط وسلاسل تحفيزية. لولي الأمر: متابعة التقدّم والمحادثات والمهام. بشخصية ودّية (بومة) وواجهة تناسب الأعمار الصغيرة.' },
         mindwell: { title: 'مايند ويل', sub: 'الصحة النفسية والتأمل', tag: 'تطبيق جوال · صحة نفسية · UI/UX', desc: 'تطبيق هادئ للصحة النفسية: تسجيل المزاج اليومي، وتمارين تنفّس موجّهة، وجلسات تأمل، ولوحة تحليلات تُظهر متوسّط المزاج والعوامل المؤثّرة — بواجهة عربية بألوان تبعث على الاسترخاء.' }
@@ -66,6 +69,7 @@ window.SITE = {
         scrapbid: { role: 'تصميم UI/UX', platform: 'ويب · جوال · لوحة إدارة', did: ['تسجيل للمنشآت على خطوتين مع التوثيق بالسجل التجاري والهوية', 'مزايدة لحظية بعدّاد انتهاء، مع البيع بسعر ثابت', 'مساحة عمل للبائع لإدارة القوائم والسومات وطلبات الشراء', 'لوحة إدارة للتوثيق ومراجعة المحتوى والمستخدمين والإيرادات', 'عربي وإنجليزي، فاتح وداكن، كمبيوتر وجوال'] },
         studybuddy: { role: 'تصميم UI/UX وتطوير كامل', platform: 'ويب', tools: 'Figma · Flutter · PostgreSQL', did: ['منصّة واحدة تجمع المقرّرات والملاحظات واللقاءات ومساعداً ذكياً', 'تتبّع المعدّل والتقدّم والشارات', 'صمّمت الواجهات في Figma ثم برمجتها بـ Flutter وPostgreSQL', 'عربي وإنجليزي بوضعين فاتح وداكن'] },
         qurrat: { role: 'تصميم وتطوير (عمل لجهة)', platform: 'موقع + لوحة تحكم', did: ['الصفحة الرئيسية و«من نحن» والبرامج والحوكمة والتواصل بهوية الجمعية', 'لوحة تحكم عربية يدير بها فريق غير تقني كل المحتوى', 'سلّمت المشروع كاملاً بصفتي القائد التقني للجمعية'] },
+        wusool: { role: 'بحث تجربة المستخدم وتصميم الواجهات', platform: 'جوال (iOS)', tools: 'Figma', did: ['إعداد احتياجات الإتاحة عند التسجيل لتخصيص الفعاليات لكل مستخدم', 'وسوم إتاحة واضحة في كل بطاقة وصفحة فعالية', 'حجز مقعد مخصّص وتذكرة مرافق مجانية ضمن خطوات الشراء', 'أداة «منير»: حجم الخط والتباين وملفات إتاحة جاهزة', 'نظام تصميم كامل بوضعين فاتح وداكن، مع حالات التحميل والخطأ والصفحات الفارغة'] },
         nusuk: { role: 'بحث تجربة المستخدم وتصميم الواجهات', platform: 'Apple Watch', tools: 'Figma', did: ['تقييم تطبيق نسك بمبادئ Nielsen الإرشادية', 'دراسة لخريطة الزحام الحرارية', 'نموذج أولي لمرافق على Apple Watch: عدّاد أشواط الطواف والسعي مع اهتزاز، أوقات الصلاة، خريطة الحرم، وزر طوارئ'] },
         mister: { role: 'هوية بصرية وتصميم منتج', platform: 'تطبيق جوال', tools: 'Figma', did: ['الشعار وشخصية البومة ونظام الألوان ودليل الهوية', 'تجربة الطالب: محادثة لكل مادة ومكتبة ومهام ونقاط وسلاسل', 'لوحة لولي الأمر لمتابعة التقدّم والمحادثات والمهام'] },
         mindwell: { role: 'تصميم وتطوير Flutter', platform: 'جوال (متعدد المنصّات)', tools: 'Flutter · Firebase', did: ['15 شاشة: تسجيل المزاج اليومي وتمارين التنفّس والتأمل ولوحة التحليلات', 'تسجيل دخول عبر Firebase Authentication', 'واجهة عربية كاملة من اليمين لليسار'] }
@@ -108,7 +112,7 @@ window.SITE = {
       brand: 'Yousef Hakeem',
       nav: { work: 'Work', about: 'About', experience: 'Experience', skills: 'Skills', process: 'Process', contact: 'Contact' },
       lead: {
-        work: 'Six selected projects across web, mobile and Apple Watch. Flip through the screens right here, or open a project to see my role and what I did.',
+        work: 'Six selected projects across web and mobile. Flip through the screens right here, or open a project to see my role and what I did.',
         about: 'UI/UX designer and IT specialist — I design for real users and build what I design.',
         experience: 'Where I have applied design and engineering in real organisations, and what I studied.',
         skills: 'Research, design, development and information technology — the toolkit behind my work.',
@@ -132,7 +136,7 @@ window.SITE = {
       aboutP: 'I work across the full cycle — from research and prototyping to visual design, development and launch — backed by hands-on experience in information technology, servers, user accounts and networks.',
       quote: 'Simplicity isn’t the absence of detail — it’s clarity of intent.',
       facts: [['University', 'Umm Al-Qura University'], ['Specialty', 'Human–Computer Interaction'], ['Field', 'UI/UX · Information Technology'], ['Languages', 'Arabic · English']],
-      stats: [['6', 'Selected projects'], ['65+', 'Screens designed'], ['3', 'Platforms: web · mobile · watch']],
+      stats: [['6', 'Selected projects'], ['70+', 'Screens designed'], ['3', 'Platforms: web · mobile · dashboards']],
       workLabel: 'Selected work',
       workH: 'Projects I designed from first idea to final screen.',
       viewCase: 'Browse screens', screens: 'screens', nextProject: 'Next project',
@@ -141,6 +145,7 @@ window.SITE = {
         scrapbid: { title: 'ScrapBid', sub: 'Industrial scrap & equipment auctions', tag: 'Auction platform · Web + mobile + admin · UI/UX', desc: 'Saudi Arabia’s marketplace for industrial scrap and equipment auctions — turning factory surplus into cash through transparent bidding. Verified sellers (commercial registration and ID), live bidding with countdowns, fixed-price or auction listings, and business-only sign-up with review and approval. I designed the whole experience: home and auction browsing, listing and bidding pages, two-step business registration, a seller workspace for listings, bids and purchase requests, and an admin console for verification, content review, users, revenue and analytics — in Arabic and English, light and dark, with a mobile version.' },
         studybuddy: { title: 'StudyBuddy', sub: 'University platform', tag: 'Graduation project · Web · UI/UX', desc: 'An all-in-one platform for university students that unifies courses, notes, meetings and an AI assistant — with GPA tracking, progress and badges. I designed the full experience in Arabic and English with light and dark modes, focused on usability and clarity.' },
         qurrat: { title: 'Qurrat Ayn', sub: 'NGO website + admin panel', tag: 'Client work · Web + Admin', desc: 'Real client work: a complete website for Qurrat Ayn, a children’s non-profit — landing, About, Programs, Governance and contact, in the association’s green and gold — plus an admin dashboard that gives staff full control of every section with no coding.' },
+        wusool: { title: 'Wusool', sub: 'City events, with accessibility made clear before you book', tag: 'Tuwaiq Academy · Mobile app · UI/UX', desc: 'An event discovery and booking app that puts accessibility first — its motto is “we all get there”. Users set their needs once — wheelchair access, audio description, sign language, nearby parking and more — and the app surfaces events that fit, showing each event’s accessibility services clearly before they book. I designed the full experience: onboarding and needs setup, home, explore and filters, event details, ticket and accessible-seat selection, payment and the digital ticket — plus “Munir”, an in-app accessibility tool, and a complete dark mode. Capstone project in Tuwaiq Academy’s UI/UX Design Bootcamp.' },
         nusuk: { title: 'Nusuk', sub: 'Hajj & Umrah on Apple Watch', tag: 'Course project · Apple Watch · UI', desc: 'A smart companion for the spiritual journey on Apple Watch — counts Tawaf and Sa’i laps with haptics, and shows prayer times, a Haram map, directions, health metrics and an SOS button. A premium dark UI with a gold touch, crafted for the small screen.' },
         mister: { title: 'Mister', sub: 'AI study companion', tag: 'Personal project · AI tutor · In progress', desc: 'An AI study companion for school students with a parent dashboard. Students chat with “Mister” per subject, browse a library, and earn points and streaks; parents follow progress, chats and tasks. Designed around a friendly owl mascot.' },
         mindwell: { title: 'MindWell', sub: 'Mental health & mindfulness', tag: 'Mobile app · Mental health · UI/UX', desc: 'A calming mental-health app: daily mood check-ins, guided breathing, meditation sessions and an insights dashboard of mood and contributing factors — a soothing Arabic (RTL) interface.' }
@@ -150,6 +155,7 @@ window.SITE = {
         scrapbid: { role: 'UI/UX design', platform: 'Web · Mobile · Admin', did: ['Two-step business registration verified by commercial registration and ID', 'Live bidding with countdowns, plus fixed-price listings', 'Seller workspace for listings, bids and purchase requests', 'Admin console for verification, content review, users and revenue', 'Arabic & English, light & dark, desktop & mobile'] },
         studybuddy: { role: 'UI/UX design & full-stack development', platform: 'Web', tools: 'Figma · Flutter · PostgreSQL', did: ['One platform for courses, notes, meetings and an AI assistant', 'GPA tracking, progress and badges', 'Designed in Figma, then built with Flutter and PostgreSQL', 'Arabic & English with light and dark modes'] },
         qurrat: { role: 'Design & development (client work)', platform: 'Website + admin dashboard', did: ['Landing, About, Programs, Governance and Contact pages in the association’s identity', 'Arabic CMS dashboard so non-technical staff manage every section', 'Delivered end to end as the association’s Technical Lead'] },
+        wusool: { role: 'UX research & UI design', platform: 'Mobile (iOS)', tools: 'Figma', did: ['Accessibility-needs setup at sign-up to personalise events', 'Clear accessibility tags on every event card and page', 'Accessible-seat booking and a free companion ticket in checkout', '“Munir” tool: text size, contrast and ready-made accessibility profiles', 'Full design system in light and dark, with loading, error and empty states'] },
         nusuk: { role: 'UX research & UI design', platform: 'Apple Watch', tools: 'Figma', did: ['Heuristic evaluation of the Nusuk app using Nielsen’s heuristics', 'Crowd-heatmap study', 'Apple Watch companion prototype: Tawaf & Sa’i lap counter with haptics, prayer times, Haram map and SOS'] },
         mister: { role: 'Brand identity & product design', platform: 'Mobile app', tools: 'Figma', did: ['Logo, owl mascot, colour system and brand guidelines', 'Student experience: per-subject chats, library, tasks, points and streaks', 'Parent dashboard to follow progress, chats and tasks'] },
         mindwell: { role: 'Design & Flutter development', platform: 'Mobile (cross-platform)', tools: 'Flutter · Firebase', did: ['15 screens: daily mood check-ins, guided breathing, meditation and insights', 'Sign-in with Firebase Authentication', 'Fully Arabic, right-to-left interface'] }

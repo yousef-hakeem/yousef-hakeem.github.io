@@ -450,5 +450,91 @@
    "w": 420,
    "h": 779
   }
+ ],
+ "wusool": [
+  {
+   "src": "media/wusool/00-cover.webp",
+   "sm": "media/wusool/00-cover-sm.webp",
+   "w": 2400,
+   "h": 1877
+  },
+  {
+   "src": "media/wusool/01-splash.webp",
+   "sm": "media/wusool/01-splash-sm.webp",
+   "w": 900,
+   "h": 1948
+  },
+  {
+   "src": "media/wusool/02-onboarding.webp",
+   "sm": "media/wusool/02-onboarding-sm.webp",
+   "w": 900,
+   "h": 1948
+  },
+  {
+   "src": "media/wusool/03-my-needs.webp",
+   "sm": "media/wusool/03-my-needs-sm.webp",
+   "w": 900,
+   "h": 1948
+  },
+  {
+   "src": "media/wusool/04-home.webp",
+   "sm": "media/wusool/04-home-sm.webp",
+   "w": 900,
+   "h": 1948
+  },
+  {
+   "src": "media/wusool/05-home-dark.webp",
+   "sm": "media/wusool/05-home-dark-sm.webp",
+   "w": 900,
+   "h": 1948
+  },
+  {
+   "src": "media/wusool/06-munir-a11y.webp",
+   "sm": "media/wusool/06-munir-a11y-sm.webp",
+   "w": 900,
+   "h": 1948
+  },
+  {
+   "src": "media/wusool/07-explore.webp",
+   "sm": "media/wusool/07-explore-sm.webp",
+   "w": 900,
+   "h": 1948
+  },
+  {
+   "src": "media/wusool/08-event.webp",
+   "sm": "media/wusool/08-event-sm.webp",
+   "w": 900,
+   "h": 1948
+  },
+  {
+   "src": "media/wusool/09-event-dark.webp",
+   "sm": "media/wusool/09-event-dark-sm.webp",
+   "w": 900,
+   "h": 1948
+  },
+  {
+   "src": "media/wusool/10-select-ticket.webp",
+   "sm": "media/wusool/10-select-ticket-sm.webp",
+   "w": 900,
+   "h": 1948
+  },
+  {
+   "src": "media/wusool/11-payment.webp",
+   "sm": "media/wusool/11-payment-sm.webp",
+   "w": 900,
+   "h": 1948
+  },
+  {
+   "src": "media/wusool/12-ticket.webp",
+   "sm": "media/wusool/12-ticket-sm.webp",
+   "w": 900,
+   "h": 1948
+  },
+  {
+   "src": "media/wusool/13-profile.webp",
+   "sm": "media/wusool/13-profile-sm.webp",
+   "w": 900,
+   "h": 1948
+  }
  ]
 }

@@ -38,7 +38,7 @@
   var palId = null;
   var PAL = {
     scrapbid: ['#c4561f', '#5a2410', '#e0883a'], studybuddy: ['#6d5bd0', '#3b2fa8', '#2a6bf0'], qurrat: ['#1d6b5f', '#b08a35', '#0f5b4f'],
-    nusuk: ['#b08a35', '#3a2d12', '#6b5a2a'], mister: ['#4f6ff0', '#7b5cff', '#2aa8f0'], mindwell: ['#1f6b6e', '#2f8f77', '#155a7a']
+    nusuk: ['#b08a35', '#3a2d12', '#6b5a2a'], wusool: ['#0b7a75', '#0b3f45', '#c9a24a'], mister: ['#4f6ff0', '#7b5cff', '#2aa8f0'], mindwell: ['#1f6b6e', '#2f8f77', '#155a7a']
   };
   // Floating screens around the hero: [project, image index, left%, top%, width(vw), depth]
   // A mirrored composition: web / phone / small phone down each side, clear of the nav bar and the name.

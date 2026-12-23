@@ -57,6 +57,7 @@
 .pv-list[data-kind="web"] .pv-shot.is-tall { grid-column: span 4; }
 .pv-list[data-kind="watch"] { grid-template-columns: repeat(auto-fill, minmax(min(100%, 460px), 1fr)); }
 .pv-list[data-kind="phone"] { grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); }
+.pv-list[data-kind="phone"] .pv-shot.is-wide { grid-column: 1 / -1; }
 .pv-shot { margin: 0; position: relative; border-radius: clamp(10px, 1.4vw, 18px); overflow: hidden; background: var(--pv-surface, rgba(255,255,255,.04));
   border: 1px solid var(--pv-line, rgba(255,255,255,.08)); cursor: zoom-in; opacity: 0; transform: translateY(40px);
   transition: opacity .8s ease, transform .9s cubic-bezier(.22,.61,.36,1); }

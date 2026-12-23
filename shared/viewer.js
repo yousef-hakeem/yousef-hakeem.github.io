@@ -72,8 +72,10 @@
     list.innerHTML = imgs.map(function (im, i) {
       // Tall (phone) screens inside a web project sit three to a row instead of filling the width.
       var tall = m.kind === 'web' && im.h > im.w * 1.1;
-      return '<figure class="pv-shot' + (tall ? ' is-tall' : '') + '" data-i="' + i + '">' +
-        '<img src="' + S.url(im.sm) + '" srcset="' + S.url(im.sm) + ' 760w, ' + S.url(im.src) + ' 1800w" sizes="' + (tall ? '(max-width: 700px) 100vw, 360px' : sizes) + '"' +
+      // A landscape cover inside a phone project spans the whole row.
+      var wide = m.kind === 'phone' && im.w > im.h;
+      return '<figure class="pv-shot' + (tall ? ' is-tall' : '') + (wide ? ' is-wide' : '') + '" data-i="' + i + '">' +
+        '<img src="' + S.url(im.sm) + '" srcset="' + S.url(im.sm) + ' 760w, ' + S.url(im.src) + ' 1800w" sizes="' + (tall ? '(max-width: 700px) 100vw, 360px' : wide ? '(max-width: 700px) 100vw, 1100px' : sizes) + '"' +
         ' width="' + im.w + '" height="' + im.h + '" alt="' + esc(p.title) + ' — ' + (i + 1) + '" loading="lazy" decoding="async">' +
         '<figcaption>' + pad(i + 1) + ' / ' + pad(imgs.length) + '</figcaption></figure>';
     }).join('');
@@ -104,6 +106,7 @@
   }
 
   function open(id, fromHistory, opts) {
+    if (S.order.indexOf(id) < 0) return; // hidden projects stay closed
     if (!S.meta[id]) return;
     if (!root) build();
     lastFocus = document.activeElement;
@@ -332,7 +335,7 @@
   });
   window.addEventListener('load', function () {
     var h = location.hash.slice(1);
-    if (h && S.meta[h]) {
+    if (h && S.meta[h] && S.order.indexOf(h) > -1) {
       history.replaceState(null, '', location.pathname + location.search);
       open(h);
     }
