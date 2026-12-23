@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Yousef Hakeem — CV</title>
+<style>
+  @font-face { font-family: 'CV Readex'; src: url(fonts/readex-300.ttf) format('truetype'); font-weight: 300; }
+  @font-face { font-family: 'CV Readex'; src: url(fonts/readex-400.ttf) format('truetype'); font-weight: 400; }
+  @font-face { font-family: 'CV Readex'; src: url(fonts/readex-500.ttf) format('truetype'); font-weight: 500; }
+  @font-face { font-family: 'CV Readex'; src: url(fonts/readex-600.ttf) format('truetype'); font-weight: 600; }
+  @page { size: A4; margin: 0; }
+  :root { --ink: #141a2b; --body: #2b3243; --muted: #687184; --line: #e2e5ec; --accent: #0b7a5c; --link: #4b3bd6; }
+  * { box-sizing: border-box; }
+  html { background: #fff; }
+  body { width: 210mm; height: 296mm; overflow: hidden; position: relative; font-family: 'CV Readex', sans-serif; font-weight: 300; font-size: 9.2pt; line-height: 1.55;
+         margin: 0; color: var(--body); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .bar { position: absolute; top: 0; left: 0; right: 0; height: 2mm; background: linear-gradient(90deg, #0b7a5c, #4b3bd6); }
+  .page { padding: 11.5mm 17mm 10mm; }
+  a { color: inherit; text-decoration: none; }
+  p, ul { margin: 0; }
+  header { display: flex; justify-content: space-between; align-items: center; gap: 6mm; }
+  h1 { margin: 0; font-size: 24pt; line-height: 1.15; font-weight: 600; color: var(--ink); letter-spacing: -.01em; }
+  .role { margin-top: 1.6mm; font-size: 11pt; font-weight: 500; color: var(--accent); }
+  .contact { margin-top: 3.4mm; display: grid; grid-template-columns: max-content max-content; gap: 1.6mm 8mm; font-size: 8.8pt; font-weight: 400; }
+  .contact a, .contact span { display: flex; align-items: center; gap: 1.6mm; white-space: nowrap; }
+  .contact svg { width: 3.4mm; height: 3.4mm; flex: none; color: var(--accent); }
+  .contact a { color: var(--link); font-weight: 500; }
+  .qr { flex: none; display: block; padding: 1.55mm 1.5mm 1.1mm; border: .26mm solid var(--line); border-radius: 2mm; }
+  .qr svg { display: block; width: 20mm; height: 20mm; }
+  .qr small { display: block; margin-top: 1.1mm; text-align: center; font-size: 7.6pt; font-weight: 500; color: var(--link); }
+  section { margin-top: 4.9mm; }
+  h2 { margin: 0 0 2.3mm; padding-bottom: 1.2mm; border-bottom: .3mm solid var(--line); font-size: 9pt; font-weight: 600; letter-spacing: .06em; color: var(--accent); line-height: 1.55; }
+  .entry + .entry { margin-top: 3mm; }
+  .eh { display: flex; justify-content: space-between; align-items: baseline; gap: 4mm; }
+  .et { font-size: 9.8pt; font-weight: 500; color: var(--ink); }
+  .org { font-weight: 400; }
+  .et a { color: var(--link); }
+  .date { flex: none; font-size: 8.8pt; font-weight: 400; color: var(--muted); white-space: nowrap; }
+  .sub { margin-top: .2mm; font-size: 8.8pt; color: var(--muted); }
+  .sub a { color: var(--link); font-weight: 400; }
+  ul { list-style: none; padding: 0; margin-top: 1.4mm; }
+  li { padding-left: 4.2mm; text-indent: -4.2mm; }
+  li + li { margin-top: .5mm; }
+  li::before { content: '•'; display: inline-block; width: 4.2mm; text-indent: 0; color: var(--accent); font-weight: 600; }
+  .proj .entry + .entry { margin-top: 2.2mm; }
+  .proj ul { margin-top: .6mm; }
+  .skills p + p { margin-top: 1mm; }
+  .skills b { font-weight: 500; color: var(--ink); }
+  .contact a { text-decoration: underline; text-decoration-color: rgba(75,59,214,.35); text-decoration-thickness: .2mm; text-underline-offset: .7mm; }
+</style>
+</head>
+<body>
+<div class="bar"></div>
+<div class="page">
+  <header>
+    <div>
+      <h1>Yousef Zain Alabdeen Hakeem</h1>
+      <p class="role">IT Specialist &amp; Full-Stack Developer</p>
+      <div class="contact">
+        <a href="tel:+966590700541"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>+966 59 070 0541</a>
+        <a href="mailto:yousef.z.hakeem@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>yousef.z.hakeem@gmail.com</a>
+        <a href="https://www.linkedin.com/in/yousef-hakeem-b09663279/"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>LinkedIn</a>
+        <a href="https://yousef-hakeem.github.io/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>Portfolio</a>
+      </div>
+    </div>
+    <a class="qr" href="https://yousef-hakeem.github.io/">{{QR}}<small>Portfolio</small></a>
+  </header>
+  <section>
+    <h2>SUMMARY</h2>
+    <p>Software Engineering Department graduate (Human-Computer Interaction, Umm Al-Qura University) with hands-on experience in IT, system administration and full-stack development.</p>
+  </section>
+  <section>
+    <h2>EXPERIENCE</h2>
+    <div class="entry">
+      <div class="eh"><span class="et">Technical Lead <span class="org">— Qoratayn Youth Association</span></span><span class="date">Jan 2026 – Aug 2026</span></div>
+      <ul>
+        <li>Built the association's complete system from scratch: front end, back end and a custom Arabic CMS dashboard.</li>
+        <li>Programmed and deployed the live production website, enabling non-technical staff to manage all content.</li>
+        <li>Delivered the entire technical solution independently, using AI tools to accelerate development.</li>
+      </ul>
+    </div>
+    <div class="entry">
+      <div class="eh"><span class="et">IT Trainee (Cooperative Training) <span class="org">— Saudi Arabian Amiantit Company</span></span><span class="date">Mar 2025 – Jul 2025</span></div>
+      <ul>
+        <li>Trained in System Administration: managed servers, user accounts and network resources.</li>
+        <li>Diagnosed and resolved system, hardware and network issues across the company's IT environment.</li>
+        <li>Gained hands-on experience in SAP ABAP development.</li>
+      </ul>
+    </div>
+  </section>
+  <section class="proj">
+    <h2>PROJECTS</h2>
+    <div class="entry">
+      <div class="eh"><span class="et">ScrapBid <span class="org">— B2B Auction Platform for Industrial Scrap</span></span><span class="date">Web · Mobile · Admin</span></div>
+      <ul><li>Bilingual auction marketplace: live bidding, verified business sign-up, seller workspace and admin console.</li></ul>
+    </div>
+    <div class="entry">
+      <div class="eh"><span class="et">Qurrat Ayn <span class="org">— Non-Profit Website &amp; Admin Dashboard</span></span><span class="date">Client Project</span></div>
+      <ul><li>Built and deployed the association's website and an Arabic CMS dashboard that staff use without code.</li></ul>
+    </div>
+    <div class="entry">
+      <div class="eh"><span class="et">StudyBuddy <span class="org">— Arabic Academic Platform for University Students</span></span><span class="date">Graduation Project</span></div>
+      <ul><li>Programmed a full-stack Arabic platform from scratch using Flutter and PostgreSQL.</li></ul>
+    </div>
+    <div class="entry">
+      <div class="eh"><span class="et">MindWell <span class="org">— Mental Health Mood-Tracking App</span></span><span class="date">Flutter</span></div>
+      <ul><li>Built a 15-screen cross-platform app with Firebase Authentication and full Arabic RTL support.</li></ul>
+    </div>
+  </section>
+  <section>
+    <h2>EDUCATION &amp; TRAINING</h2>
+    <div class="entry">
+      <div class="eh"><span class="et">UI/UX Design Bootcamp <span class="org">— Tuwaiq Academy</span></span><span class="date">Completing Dec 2026</span></div>
+      <p class="sub">Intensive, hands-on bootcamp in user-centered design, UX research and prototyping.</p>
+    </div>
+    <div class="entry">
+      <div class="eh"><span class="et">Bachelor of Human-Computer Interaction (HCI) <span class="org">— Umm Al-Qura University, Makkah</span></span><span class="date">Graduated 2026</span></div>
+      <p class="sub">Software Engineering Department</p>
+    </div>
+  </section>
+  <section class="skills">
+    <h2>SKILLS</h2>
+    <p><b>IT &amp; Systems:</b> System Administration, Server &amp; User Account Management, Network &amp; System Troubleshooting</p>
+    <p><b>Enterprise Systems:</b> SAP ABAP (Fundamentals)</p>
+    <p><b>Development:</b> HTML, CSS, JavaScript, Flutter (Dart), SQL, PostgreSQL, Firebase, Git, Web Deployment</p>
+    <p><b>AI &amp; Automation:</b> AI-Assisted Development, Prompt Engineering, AI Tool Integration, Workflow Automation</p>
+    <p><b>Soft Skills:</b> Teamwork, Problem-Solving, Time Management, Fast Learner</p>
+    <p><b>Languages:</b> Arabic (Native), English</p>
+  </section>
+</div>
+</body>
+</html>
