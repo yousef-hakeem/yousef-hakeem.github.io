@@ -536,5 +536,85 @@
    "w": 900,
    "h": 1948
   }
+ ],
+ "dallah": [
+  {
+   "src": "media/dallah/00-cover.webp",
+   "sm": "media/dallah/00-cover-sm.webp",
+   "w": 2400,
+   "h": 1877
+  },
+  {
+   "src": "media/dallah/01-home.webp",
+   "sm": "media/dallah/01-home-sm.webp",
+   "w": 900,
+   "h": 1951
+  },
+  {
+   "src": "media/dallah/02-home-dark.webp",
+   "sm": "media/dallah/02-home-dark-sm.webp",
+   "w": 900,
+   "h": 1951
+  },
+  {
+   "src": "media/dallah/03-home-en.webp",
+   "sm": "media/dallah/03-home-en-sm.webp",
+   "w": 900,
+   "h": 1951
+  },
+  {
+   "src": "media/dallah/04-login.webp",
+   "sm": "media/dallah/04-login-sm.webp",
+   "w": 900,
+   "h": 1951
+  },
+  {
+   "src": "media/dallah/05-booking-en.webp",
+   "sm": "media/dallah/05-booking-en-sm.webp",
+   "w": 900,
+   "h": 1951
+  },
+  {
+   "src": "media/dallah/06-review-dark.webp",
+   "sm": "media/dallah/06-review-dark-sm.webp",
+   "w": 900,
+   "h": 1951
+  },
+  {
+   "src": "media/dallah/07-apple-pay.webp",
+   "sm": "media/dallah/07-apple-pay-sm.webp",
+   "w": 900,
+   "h": 1951
+  },
+  {
+   "src": "media/dallah/08-check-in.webp",
+   "sm": "media/dallah/08-check-in-sm.webp",
+   "w": 900,
+   "h": 1951
+  },
+  {
+   "src": "media/dallah/09-family-accounts.webp",
+   "sm": "media/dallah/09-family-accounts-sm.webp",
+   "w": 900,
+   "h": 1951
+  },
+  {
+   "src": "media/dallah/10-lab-result.webp",
+   "sm": "media/dallah/10-lab-result-sm.webp",
+   "w": 900,
+   "h": 1951
+  },
+  {
+   "src": "media/dallah/11-ai-assistant.webp",
+   "sm": "media/dallah/11-ai-assistant-sm.webp",
+   "w": 900,
+   "h": 1951
+  },
+  {
+   "src": "media/dallah/12-munir-a11y.webp",
+   "sm": "media/dallah/12-munir-a11y-sm.webp",
+   "w": 900,
+   "h": 1951
+  }
  ]
 }
