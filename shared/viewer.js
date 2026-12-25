@@ -19,6 +19,8 @@
   var root, scroller, crumb, closeBtn, head, list, nextBtn, io;
   var current = null, lastFocus = null;
 
+  // Listed projects, plus hidden ones whose links were already shared.
+  function canOpen(id) { return S.order.indexOf(id) > -1 || (S.linkOnly || []).indexOf(id) > -1; }
   function nextId(id) { var o = S.order; return o[(o.indexOf(id) + 1) % o.length]; }
 
   function build() {
@@ -60,7 +62,8 @@
     current = id;
     var t = S.tr(), p = t.P[id], m = S.meta[id], imgs = window.MEDIA[id];
     var sizes = m.kind === 'web' ? '(max-width: 700px) 100vw, 1100px' : m.kind === 'watch' ? '(max-width: 700px) 100vw, 560px' : '(max-width: 700px) 100vw, 360px';
-    crumb.innerHTML = '<b>' + pad(S.order.indexOf(id) + 1) + '</b> / ' + pad(S.order.length) + ' — ' + esc(p.title);
+    var at = S.order.indexOf(id);
+    crumb.innerHTML = (at < 0 ? '' : '<b>' + pad(at + 1) + '</b> / ' + pad(S.order.length) + ' — ') + esc(p.title);
     closeBtn.querySelector('span').textContent = t.close;
     head.innerHTML =
       '<div class="pv-tag">' + esc(p.tag) + '</div>' +
@@ -106,7 +109,7 @@
   }
 
   function open(id, fromHistory, opts) {
-    if (S.order.indexOf(id) < 0) return; // hidden projects stay closed
+    if (!canOpen(id)) return; // hidden projects stay closed
     if (!S.meta[id]) return;
     if (!root) build();
     lastFocus = document.activeElement;
@@ -335,7 +338,7 @@
   });
   window.addEventListener('load', function () {
     var h = location.hash.slice(1);
-    if (h && S.meta[h] && S.order.indexOf(h) > -1) {
+    if (h && S.meta[h] && canOpen(h)) {
       history.replaceState(null, '', location.pathname + location.search);
       open(h);
     }

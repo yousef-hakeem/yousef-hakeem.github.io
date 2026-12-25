@@ -38,15 +38,15 @@
   var palId = null;
   var PAL = {
     scrapbid: ['#c4561f', '#5a2410', '#e0883a'], studybuddy: ['#6d5bd0', '#3b2fa8', '#2a6bf0'], qurrat: ['#1d6b5f', '#b08a35', '#0f5b4f'],
-    nusuk: ['#b08a35', '#3a2d12', '#6b5a2a'], wusool: ['#0b7a75', '#0b3f45', '#c9a24a'], dallah: ['#138277', '#062b28', '#1aae9f'], mister: ['#4f6ff0', '#7b5cff', '#2aa8f0'], mindwell: ['#1f6b6e', '#2f8f77', '#155a7a']
+    nusuk: ['#b08a35', '#3a2d12', '#6b5a2a'], wusool: ['#0b7a75', '#0b3f45', '#c9a24a'], dallah: ['#138277', '#062b28', '#1aae9f'], mister: ['#4f6ff0', '#7b5cff', '#2aa8f0'], mindwell: ['#1f6b6e', '#2f8f77', '#155a7a'], saco: ['#c4321f', '#191970', '#8a5a3a']
   };
   // Floating screens around the hero: [project, image index, left%, top%, width(vw), depth]
   // A mirrored composition: web / phone / small phone down each side, clear of the nav bar and the name.
   var FLOAT = []; // the desktop hero stays clean: name, role, intro, actions
   // Fanned phone screens under the hero on small screens: [project, image index]
-  var DECK = [['mindwell', 2], ['scrapbid', 13], ['mister', 0]];
+  var DECK = [['wusool', 4], ['scrapbid', 13], ['mister', 0]];
   // Desktop hero gallery: a calm, symmetric line-up under the actions. [project, image index, slot, kind (w = web, p = phone)]
-  var GALLERY = [['mindwell', 2, 'lp', 'p'], ['studybuddy', 1, 'l', 'w'], ['scrapbid', 1, 'c', 'w'], ['qurrat', 0, 'r', 'w'], ['mindwell', 0, 'rp', 'p']];
+  var GALLERY = [['wusool', 4, 'lp', 'p'], ['studybuddy', 1, 'l', 'w'], ['scrapbid', 1, 'c', 'w'], ['qurrat', 0, 'r', 'w'], ['dallah', 1, 'rp', 'p']];
 
   /* ---------- language + theme ---------- */
   function setLang(l) { document.documentElement.lang = l; document.documentElement.dir = S.t[l].dir; try { localStorage.setItem('yh-lang', l); } catch (e) {} }

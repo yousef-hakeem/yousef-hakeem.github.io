@@ -616,5 +616,67 @@
    "w": 900,
    "h": 1951
   }
+ ],
+ "saco": [
+  {
+   "src": "media/saco/00-cover.webp",
+   "sm": "media/saco/00-cover-sm.webp",
+   "w": 2400,
+   "h": 1500
+  },
+  {
+   "src": "media/saco/01-hero.webp",
+   "sm": "media/saco/01-hero-sm.webp",
+   "w": 2400,
+   "h": 1267
+  },
+  {
+   "src": "media/saco/02-inside-the-box.webp",
+   "sm": "media/saco/02-inside-the-box-sm.webp",
+   "w": 2400,
+   "h": 1433
+  },
+  {
+   "src": "media/saco/03-call-to-action.webp",
+   "sm": "media/saco/03-call-to-action-sm.webp",
+   "w": 2400,
+   "h": 1173
+  },
+  {
+   "src": "media/saco/04-mobile.webp",
+   "sm": "media/saco/04-mobile-sm.webp",
+   "w": 2400,
+   "h": 1500
+  },
+  {
+   "src": "media/saco/05-directions.webp",
+   "sm": "media/saco/05-directions-sm.webp",
+   "w": 2400,
+   "h": 1500
+  },
+  {
+   "src": "media/saco/06-campaign-brief.webp",
+   "sm": "media/saco/06-campaign-brief-sm.webp",
+   "w": 1640,
+   "h": 1434
+  },
+  {
+   "src": "media/saco/07-moodboard.webp",
+   "sm": "media/saco/07-moodboard-sm.webp",
+   "w": 2000,
+   "h": 1400
+  },
+  {
+   "src": "media/saco/08-style-guide.webp",
+   "sm": "media/saco/08-style-guide-sm.webp",
+   "w": 2000,
+   "h": 1664
+  },
+  {
+   "src": "media/saco/09-components.webp",
+   "sm": "media/saco/09-components-sm.webp",
+   "w": 1604,
+   "h": 1704
+  }
  ]
 }
