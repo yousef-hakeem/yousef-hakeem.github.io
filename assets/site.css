@@ -293,6 +293,7 @@ section { position: relative; padding: clamp(56px, 6.5vw, 104px) var(--pad); }
 .c-grid { margin-top: 34px; display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; }
 .c-grid .c-item { grid-column: span 2; }
 .c-grid .c-cv { grid-column: span 3; }
+.c-grid.is-even .c-item { grid-column: span 3; }
 .c-item { border-radius: 18px; padding: 18px; text-decoration: none; display: flex; flex-direction: column; gap: 6px; align-items: flex-start; transition: background .3s, border-color .3s, transform .4s var(--ease); }
 .c-item:hover { background: var(--glass-2); border-color: var(--accent); transform: translateY(-4px); }
 .c-item span { color: var(--muted); font-size: 13.5px; }

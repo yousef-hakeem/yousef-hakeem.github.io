@@ -5,6 +5,7 @@ window.SITE = {
   whatsapp: 'https://wa.me/966590700541',
   email: 'yousef.z.hakeem@gmail.com',
   linkedin: 'https://www.linkedin.com/in/yousef-hakeem-b09663279/',
+  behance: 'https://www.behance.net/yousefhakeem2', // profile link; the contact card shows only when this is filled in
   cv: 'Yousef_Hakeem_CV.pdf?v=20261225b',
   cvIT: 'Yousef_Hakeem_CV_IT.pdf?v=20261216g',
 
@@ -107,7 +108,7 @@ window.SITE = {
       contactLabel: 'تواصل',
       contactH: 'لنعمل معاً.',
       contactP: 'عندك مشروع أو فرصة عمل؟ يسعدني أسمع منك.',
-      call: 'اتصال', whatsapp: 'واتساب', emailLbl: 'البريد', linkedin: 'لينكدإن',
+      call: 'اتصال', whatsapp: 'واتساب', emailLbl: 'البريد', linkedin: 'لينكدإن', behance: 'بيهانس',
       waAct: 'أرسل رسالة', liAct: 'عرض الحساب', dlAct: 'تحميل PDF', navCta: 'تواصل معي',
       localTime: 'السعودية',
       footer: '© ٢٠٢٦ يوسف حكيم',
@@ -197,7 +198,7 @@ window.SITE = {
       contactLabel: 'Contact',
       contactH: 'Let’s work together.',
       contactP: 'Have a project or an opportunity? I’d love to hear from you.',
-      call: 'Call', whatsapp: 'WhatsApp', emailLbl: 'Email', linkedin: 'LinkedIn',
+      call: 'Call', whatsapp: 'WhatsApp', emailLbl: 'Email', linkedin: 'LinkedIn', behance: 'Behance',
       waAct: 'Send a message', liAct: 'View profile', dlAct: 'Download PDF', navCta: 'Get in touch',
       localTime: 'Saudi Arabia',
       footer: '© 2026 Yousef Hakeem',

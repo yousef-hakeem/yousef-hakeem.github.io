@@ -187,10 +187,11 @@
       '<section id="contact" data-fab-hide><div class="contact-card glass"><span class="eyebrow glass"><b class="on-grad">' + num('contact') + '</b>' + esc(t.contactLabel) + '</span>' +
         '<h2 class="contact-h kufi" data-reveal>' + W(t.contactH) + '</h2><p class="contact-p">' + esc(t.contactP) + '</p>' +
         '<a class="mail grad" href="mailto:' + S.email + '">' + S.email + '</a>' +
-        '<div class="c-grid">' +
+        '<div class="c-grid' + (S.behance ? ' is-even' : '') + '">' +
           '<a class="c-item glass" href="tel:' + S.phone + '"><span>' + esc(t.call) + '</span><strong class="ltr">' + S.phoneDisplay + '</strong></a>' +
           '<a class="c-item glass" href="' + S.whatsapp + '" target="_blank" rel="noopener"><span>' + esc(t.whatsapp) + '</span><strong>' + esc(t.waAct) + S.arw('ne') + '</strong></a>' +
           '<a class="c-item glass" href="' + S.linkedin + '" target="_blank" rel="noopener"><span>' + esc(t.linkedin) + '</span><strong>' + esc(t.liAct) + S.arw('ne') + '</strong></a>' +
+          (S.behance ? '<a class="c-item glass" href="' + S.behance + '" target="_blank" rel="noopener"><span>' + esc(t.behance) + '</span><strong>' + esc(t.liAct) + S.arw('ne') + '</strong></a>' : '') +
           '<a class="c-item c-cv glass" href="' + S.url(S.cv) + '" target="_blank" rel="noopener"><span>' + esc(t.cvUX) + '</span><strong>' + esc(t.dlAct) + S.arw('down') + '</strong></a>' +
           '<a class="c-item c-cv glass" href="' + S.url(S.cvIT) + '" target="_blank" rel="noopener"><span>' + esc(t.cvIT) + '</span><strong>' + esc(t.dlAct) + S.arw('down') + '</strong></a>' +
         '</div></div>' +
