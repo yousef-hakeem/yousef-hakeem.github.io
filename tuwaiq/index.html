@@ -12,7 +12,7 @@
 <style>
   html, body { margin: 0; height: 100%; background: #1B1433; overflow: hidden; overscroll-behavior: none; }
   #screen { position: fixed; overflow: hidden; background: #fff; }
-  #app { position: absolute; border: 0; }
+  #app { position: absolute; left: 0; top: 0; border: 0; transform-origin: 0 0; }
   /* White with the status bar: exactly how the Figma splash begins, until Figma is ready. */
   #wait { position: absolute; inset: 0; background: #fff; pointer-events: none; }
   #wait img { display: block; width: 100%; }
@@ -22,26 +22,25 @@
 <body>
 <div id="screen">
   <iframe id="app" title="النموذج التفاعلي لتطبيق أكاديمية طويق" allow="fullscreen" allowfullscreen
-    src="https://embed.figma.com/proto/e4IfwGAS7zvvmSOVGv0vUO/Final-Capstone?page-id=127%3A7984&node-id=110-8068&starting-point-node-id=110%3A8068&scaling=scale-down-width&content-scaling=fixed&hide-ui=1&device-frame=0&hotspot-hints=0&footer=false&embed-host=tuwaiq-app"></iframe>
+    src="https://embed.figma.com/proto/e4IfwGAS7zvvmSOVGv0vUO/Final-Capstone?page-id=127%3A7984&node-id=110-8068&starting-point-node-id=110%3A8068&scaling=scale-down-width&content-scaling=responsive&hide-ui=1&device-frame=0&hotspot-hints=0&footer=false&embed-host=tuwaiq-app"></iframe>
   <div id="wait"><img src="bar.svg" alt=""></div>
 </div>
 <script>
-  // The whole 440 x 956 screen is scaled down to fit any phone, so nothing is cut.
+  // On a phone the app fills the whole screen, edge to edge, whatever its size.
+  // Screens are 440 wide, so the frame is laid out at 440 and scaled to the phone's width; Figma adapts the height.
+  // On a computer or tablet the app is shown in the shape of a phone.
   var W = 440, H = 956, screenBox = document.getElementById('screen'), app = document.getElementById('app');
-  // Figma keeps a 16px margin around the screen, except on iPhone and iPad where it fills the frame.
-  var apple = /iPhone|iPad|iPod/.test(navigator.userAgent) || (/Mac/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
-  var M = apple ? 0 : 16;
   function fit() {
-    var v = window.visualViewport, w = v ? v.width * v.scale : innerWidth, h = v ? v.height * v.scale : innerHeight;
-    var s = Math.min(w / W, h / H);
-    app.style.left = app.style.top = -M + 'px';
-    app.style.width = W * s + 2 * M + 'px';
-    app.style.height = H * s + 2 * M + 'px';
-    screenBox.style.width = W * s + 'px';
-    screenBox.style.height = H * s + 'px';
-    screenBox.style.left = (w - W * s) / 2 + 'px';
-    screenBox.style.top = (h - H * s) / 2 + 'px';
-    screenBox.style.borderRadius = w - W * s > 2 ? 40 * s + 'px' : '0';
+    var w = innerWidth, h = innerHeight, phone = w / h < 0.72;
+    var s = phone ? w / W : Math.min(w / W, h / H), bw = W * s, bh = phone ? h : H * s;
+    app.style.width = W + 'px';
+    app.style.height = bh / s + 'px';
+    app.style.transform = 'scale(' + s + ')';
+    screenBox.style.width = bw + 'px';
+    screenBox.style.height = bh + 'px';
+    screenBox.style.left = (w - bw) / 2 + 'px';
+    screenBox.style.top = (h - bh) / 2 + 'px';
+    screenBox.style.borderRadius = phone ? '0' : 40 * s + 'px';
   }
   fit();
   addEventListener('resize', fit);
