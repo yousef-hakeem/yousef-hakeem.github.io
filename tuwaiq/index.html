@@ -6,12 +6,13 @@
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#1B1433">
 <meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="mobile-web-app-capable" content="yes">
 <title>تطبيق أكاديمية طويق · مشروع طلابي</title>
 <style>
   html, body { margin: 0; height: 100%; background: #1B1433; overflow: hidden; overscroll-behavior: none; }
   #screen { position: fixed; overflow: hidden; background: #fff; }
-  #app { position: absolute; left: -16px; top: -16px; border: 0; }
+  #app { position: absolute; border: 0; }
   #wait { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; background: #4A30B0; color: #fff; font: 500 18px/1.8 system-ui, sans-serif; text-align: center; padding: 24px; transition: opacity .4s; }
   #wait.done { opacity: 0; pointer-events: none; }
 </style>
@@ -25,12 +26,15 @@
 <script>
   // The whole 440 x 956 screen is scaled down to fit any phone, so nothing is cut.
   var W = 440, H = 956, screenBox = document.getElementById('screen'), app = document.getElementById('app');
+  // Figma keeps a 16px margin around the screen, except on iPhone and iPad where it fills the frame.
+  var apple = /iPhone|iPad|iPod/.test(navigator.userAgent) || (/Mac/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
+  var M = apple ? 0 : 16;
   function fit() {
     var v = window.visualViewport, w = v ? v.width * v.scale : innerWidth, h = v ? v.height * v.scale : innerHeight;
     var s = Math.min(w / W, h / H);
-    // Figma keeps a 16px margin on every side: make the frame 32px larger and hide it.
-    app.style.width = W * s + 32 + 'px';
-    app.style.height = H * s + 32 + 'px';
+    app.style.left = app.style.top = -M + 'px';
+    app.style.width = W * s + 2 * M + 'px';
+    app.style.height = H * s + 2 * M + 'px';
     screenBox.style.width = W * s + 'px';
     screenBox.style.height = H * s + 'px';
     screenBox.style.left = (w - W * s) / 2 + 'px';
