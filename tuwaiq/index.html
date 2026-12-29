@@ -85,8 +85,13 @@
     open();
   }
   function open() { if (ready && now === HOME) setTimeout(function () { cover.className = 'done'; }, 350); }
-  // Figma draws its first screen a few seconds after the frame has loaded.
-  app.addEventListener('load', function () { setTimeout(function () { ready = true; open(); }, 5000); });
+  // The frame loads twice: a short Figma page first, then the app, which draws about 4 seconds later.
+  var loads = 0, timer;
+  app.addEventListener('load', function () {
+    loads++;
+    clearTimeout(timer);
+    timer = setTimeout(function () { ready = true; open(); }, loads > 1 ? 5000 : 15000);
+  });
 
   var scene = cover.querySelector('.scene'), started = Date.now();
   function play() {
