@@ -15,6 +15,9 @@
   #app { position: absolute; border: 0; }
   /* The splash and introduction play here at once, while Figma loads the app behind them. */
   #cover { position: absolute; left: 0; top: 0; width: 440px; height: 956px; transform-origin: 0 0; background: #fff; overflow: hidden; touch-action: none; user-select: none; -webkit-user-select: none; transition: opacity .35s; }
+  /* While Figma is still blank (white), "darken" lets the same home picture show through it. */
+  #under { position: absolute; left: 0; top: 0; width: 100%; height: 100%; }
+  .under #app { mix-blend-mode: darken; }
   #cover.done { opacity: 0; pointer-events: none; }
   #cover img { position: absolute; display: block; -webkit-user-drag: none; pointer-events: none; }
   .page { position: absolute; inset: 0; opacity: 0; visibility: hidden; transition: opacity .35s, visibility 0s .35s; }
@@ -38,7 +41,8 @@
 </style>
 </head>
 <body>
-<div id="screen">
+<div id="screen" class="under">
+  <img id="under" src="v0.webp" alt="">
   <iframe id="app" title="النموذج التفاعلي لتطبيق أكاديمية طويق" allow="fullscreen" allowfullscreen
     src="https://embed.figma.com/proto/e4IfwGAS7zvvmSOVGv0vUO/Final-Capstone?page-id=127%3A7984&node-id=283-15169&starting-point-node-id=283%3A15169&scaling=scale-down-width&content-scaling=fixed&hide-ui=1&device-frame=0&hotspot-hints=0&footer=false&embed-host=tuwaiq-app"></iframe>
   <div id="cover">
@@ -85,13 +89,19 @@
     open();
   }
   function open() { if (ready && now === HOME) setTimeout(function () { cover.className = 'done'; }, 350); }
-  // The frame loads twice: a short Figma page first, then the app, which draws about 4 seconds later.
-  var loads = 0, timer;
+  // The frame loads twice: a short Figma page first, then the app, which draws a few seconds later.
+  var loads = 0, timer, under = document.getElementById('under');
+  function clear() { if (under) { screenBox.className = ''; under.remove(); under = null; } }
   app.addEventListener('load', function () {
     loads++;
     clearTimeout(timer);
-    timer = setTimeout(function () { ready = true; open(); }, loads > 1 ? 5000 : 15000);
+    timer = setTimeout(function () {
+      ready = true; open();
+      setTimeout(clear, 9000);
+    }, loads > 1 ? 4500 : 15000);
   });
+  // The first tap inside the app removes the picture, so other screens are never mixed with it.
+  addEventListener('blur', function () { if (ready && cover.className) clear(); });
 
   var scene = cover.querySelector('.scene'), started = Date.now();
   function play() {
