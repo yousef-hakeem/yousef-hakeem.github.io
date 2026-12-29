@@ -50,7 +50,7 @@
   var loads = 0, timer;
   app.addEventListener('load', function () {
     clearTimeout(timer);
-    timer = setTimeout(function () { document.getElementById('wait').className = 'done'; }, ++loads > 1 ? 2200 : 9000);
+    timer = setTimeout(function () { document.getElementById('wait').className = 'done'; }, ++loads > 1 ? 3000 : 9000);
   });
 </script>
 </body>
