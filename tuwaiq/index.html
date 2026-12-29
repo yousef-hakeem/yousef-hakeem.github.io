@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1B1433">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<title>تطبيق أكاديمية طويق · مشروع طلابي</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #1B1433; overflow: hidden; overscroll-behavior: none; }
+  #screen { position: fixed; overflow: hidden; background: #fff; }
+  #app { position: absolute; left: -16px; top: -16px; border: 0; }
+  #wait { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; background: #4A30B0; color: #fff; font: 500 18px/1.8 system-ui, sans-serif; text-align: center; padding: 24px; transition: opacity .4s; }
+  #wait.done { opacity: 0; pointer-events: none; }
+</style>
+</head>
+<body>
+<div id="screen">
+  <iframe id="app" title="النموذج التفاعلي لتطبيق أكاديمية طويق" allow="fullscreen" allowfullscreen
+    src="https://embed.figma.com/proto/e4IfwGAS7zvvmSOVGv0vUO/Final-Capstone?page-id=127%3A7984&node-id=110-8068&starting-point-node-id=110%3A8068&scaling=scale-down-width&content-scaling=fixed&hide-ui=1&device-frame=0&hotspot-hints=0&footer=false&embed-host=tuwaiq-app"></iframe>
+  <div id="wait">نجهّز لك التطبيق<br>لحظات ويفتح</div>
+</div>
+<script>
+  // The whole 440 x 956 screen is scaled down to fit any phone, so nothing is cut.
+  var W = 440, H = 956, screenBox = document.getElementById('screen'), app = document.getElementById('app');
+  function fit() {
+    var v = window.visualViewport, w = v ? v.width * v.scale : innerWidth, h = v ? v.height * v.scale : innerHeight;
+    var s = Math.min(w / W, h / H);
+    // Figma keeps a 16px margin on every side: make the frame 32px larger and hide it.
+    app.style.width = W * s + 32 + 'px';
+    app.style.height = H * s + 32 + 'px';
+    screenBox.style.width = W * s + 'px';
+    screenBox.style.height = H * s + 'px';
+    screenBox.style.left = (w - W * s) / 2 + 'px';
+    screenBox.style.top = (h - H * s) / 2 + 'px';
+    screenBox.style.borderRadius = w - W * s > 2 ? 40 * s + 'px' : '0';
+  }
+  fit();
+  addEventListener('resize', fit);
+  addEventListener('orientationchange', fit);
+  if (window.visualViewport) visualViewport.addEventListener('resize', fit);
+  app.addEventListener('load', function () { setTimeout(function () { document.getElementById('wait').className = 'done'; }, 2500); });
+</script>
+</body>
+</html>
