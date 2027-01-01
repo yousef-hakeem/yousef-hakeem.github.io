@@ -684,7 +684,7 @@
    "src": "media/tuwaiq/00-cover.webp",
    "sm": "media/tuwaiq/00-cover-sm.webp",
    "w": 2400,
-   "h": 1876
+   "h": 1350
   },
   {
    "src": "media/tuwaiq/01-splash.webp",
@@ -705,6 +705,12 @@
    "h": 1955
   },
   {
+   "src": "media/tuwaiq/25-program.webp",
+   "sm": "media/tuwaiq/25-program-sm.webp",
+   "w": 900,
+   "h": 1955
+  },
+  {
    "src": "media/tuwaiq/04-apply.webp",
    "sm": "media/tuwaiq/04-apply-sm.webp",
    "w": 900,
@@ -713,6 +719,12 @@
   {
    "src": "media/tuwaiq/05-track.webp",
    "sm": "media/tuwaiq/05-track-sm.webp",
+   "w": 900,
+   "h": 1955
+  },
+  {
+   "src": "media/tuwaiq/26-interview.webp",
+   "sm": "media/tuwaiq/26-interview-sm.webp",
    "w": 900,
    "h": 1955
   },
@@ -731,6 +743,12 @@
   {
    "src": "media/tuwaiq/16-tasks.webp",
    "sm": "media/tuwaiq/16-tasks-sm.webp",
+   "w": 900,
+   "h": 1955
+  },
+  {
+   "src": "media/tuwaiq/28-submit.webp",
+   "sm": "media/tuwaiq/28-submit-sm.webp",
    "w": 900,
    "h": 1955
   },
@@ -759,20 +777,8 @@
    "h": 1955
   },
   {
-   "src": "media/tuwaiq/14-assistant.webp",
-   "sm": "media/tuwaiq/14-assistant-sm.webp",
-   "w": 900,
-   "h": 1955
-  },
-  {
-   "src": "media/tuwaiq/23-events.webp",
-   "sm": "media/tuwaiq/23-events-sm.webp",
-   "w": 900,
-   "h": 1955
-  },
-  {
-   "src": "media/tuwaiq/20-opportunities.webp",
-   "sm": "media/tuwaiq/20-opportunities-sm.webp",
+   "src": "media/tuwaiq/13-graduate.webp",
+   "sm": "media/tuwaiq/13-graduate-sm.webp",
    "w": 900,
    "h": 1955
   },
@@ -783,8 +789,20 @@
    "h": 1955
   },
   {
-   "src": "media/tuwaiq/13-graduate.webp",
-   "sm": "media/tuwaiq/13-graduate-sm.webp",
+   "src": "media/tuwaiq/20-opportunities.webp",
+   "sm": "media/tuwaiq/20-opportunities-sm.webp",
+   "w": 900,
+   "h": 1955
+  },
+  {
+   "src": "media/tuwaiq/29-executive-home.webp",
+   "sm": "media/tuwaiq/29-executive-home-sm.webp",
+   "w": 900,
+   "h": 1955
+  },
+  {
+   "src": "media/tuwaiq/30-executive-program.webp",
+   "sm": "media/tuwaiq/30-executive-program-sm.webp",
    "w": 900,
    "h": 1955
   },
@@ -795,8 +813,26 @@
    "h": 1955
   },
   {
+   "src": "media/tuwaiq/31-nominations.webp",
+   "sm": "media/tuwaiq/31-nominations-sm.webp",
+   "w": 900,
+   "h": 1955
+  },
+  {
    "src": "media/tuwaiq/21-junior-home.webp",
    "sm": "media/tuwaiq/21-junior-home-sm.webp",
+   "w": 900,
+   "h": 1955
+  },
+  {
+   "src": "media/tuwaiq/32-junior-challenge.webp",
+   "sm": "media/tuwaiq/32-junior-challenge-sm.webp",
+   "w": 900,
+   "h": 1955
+  },
+  {
+   "src": "media/tuwaiq/33-junior-privacy.webp",
+   "sm": "media/tuwaiq/33-junior-privacy-sm.webp",
    "w": 900,
    "h": 1955
   },
@@ -813,20 +849,38 @@
    "h": 1955
   },
   {
-   "src": "media/tuwaiq/09-trainee-dark.webp",
-   "sm": "media/tuwaiq/09-trainee-dark-sm.webp",
+   "src": "media/tuwaiq/34-guardian-summary.webp",
+   "sm": "media/tuwaiq/34-guardian-summary-sm.webp",
    "w": 900,
    "h": 1955
   },
   {
-   "src": "media/tuwaiq/10-pass-dark.webp",
-   "sm": "media/tuwaiq/10-pass-dark-sm.webp",
+   "src": "media/tuwaiq/14-assistant.webp",
+   "sm": "media/tuwaiq/14-assistant-sm.webp",
    "w": 900,
    "h": 1955
   },
   {
-   "src": "media/tuwaiq/11-trainee-en.webp",
-   "sm": "media/tuwaiq/11-trainee-en-sm.webp",
+   "src": "media/tuwaiq/23-events.webp",
+   "sm": "media/tuwaiq/23-events-sm.webp",
+   "w": 900,
+   "h": 1955
+  },
+  {
+   "src": "media/tuwaiq/35-today-dark.webp",
+   "sm": "media/tuwaiq/35-today-dark-sm.webp",
+   "w": 900,
+   "h": 1955
+  },
+  {
+   "src": "media/tuwaiq/36-explore-en.webp",
+   "sm": "media/tuwaiq/36-explore-en-sm.webp",
+   "w": 900,
+   "h": 1955
+  },
+  {
+   "src": "media/tuwaiq/37-chats-dark-en.webp",
+   "sm": "media/tuwaiq/37-chats-dark-en-sm.webp",
    "w": 900,
    "h": 1955
   }

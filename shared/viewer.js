@@ -76,12 +76,16 @@
       caseBlock(id, t, m) +
       '<span class="pv-count">' + imgs.length + ' ' + esc(t.screens) + '</span>';
     list.dataset.kind = m.kind;
+    list.classList.toggle('is-grouped', !!((t.C || {})[id] || {}).groups);
+    // Optional headings that group the screens by user path: [first screen, title, line].
+    var groups = {};
+    (((t.C || {})[id] || {}).groups || []).forEach(function (g) { groups[g[0]] = '<div class="pv-group"><h3>' + esc(g[1]) + '</h3><p>' + esc(g[2]) + '</p></div>'; });
     list.innerHTML = imgs.map(function (im, i) {
       // Tall (phone) screens inside a web project sit three to a row instead of filling the width.
       var tall = m.kind === 'web' && im.h > im.w * 1.1;
       // A landscape cover inside a phone project spans the whole row.
       var wide = m.kind === 'phone' && im.w > im.h;
-      return '<figure class="pv-shot' + (tall ? ' is-tall' : '') + (wide ? ' is-wide' : '') + '" data-i="' + i + '">' +
+      return (groups[i] || '') + '<figure class="pv-shot' + (tall ? ' is-tall' : '') + (wide ? ' is-wide' : '') + '" data-i="' + i + '">' +
         '<img src="' + S.url(im.sm) + '" srcset="' + S.url(im.sm) + ' 760w, ' + S.url(im.src) + ' 1800w" sizes="' + (tall ? '(max-width: 700px) 100vw, 360px' : wide ? '(max-width: 700px) 100vw, 1100px' : sizes) + '"' +
         ' width="' + im.w + '" height="' + im.h + '" alt="' + esc(p.title) + ' — ' + (i + 1) + '" loading="lazy" decoding="async">' +
         '<figcaption>' + pad(i + 1) + ' / ' + pad(imgs.length) + '</figcaption></figure>';
