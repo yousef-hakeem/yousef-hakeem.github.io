@@ -72,6 +72,7 @@
       S.award(p, 'pv-award', p.awardAt) +
       '<p class="pv-desc">' + esc(p.desc) + '</p>' +
       (p.nums ? '<dl class="pv-nums">' + p.nums.map(function (n) { return '<div><dt>' + esc(n[1]) + '</dt><dd>' + esc(n[0]) + '</dd></div>'; }).join('') + '</dl>' : '') +
+      ((t.C[id] || {}).feat ? '<div class="pv-feat">' + didList(t.C[id].feat) + '</div>' : '') +
       caseBlock(id, t, m) +
       '<span class="pv-count">' + imgs.length + ' ' + esc(t.screens) + '</span>';
     list.dataset.kind = m.kind;
@@ -100,15 +101,16 @@
     shots.forEach(function (s) { io.observe(s); });
   }
 
+  function didList(g) {
+    return '<div class="pv-did"><h3>' + esc(g.h) + '</h3><ul>' + g.items.map(function (d) { return '<li>' + esc(d) + '</li>'; }).join('') + '</ul></div>';
+  }
   // Case facts: role, platform, tools, what I did, and a live link when the project has one.
   function caseBlock(id, t, m) {
     var c = t.C && t.C[id];
     if (!c) return '';
     var facts = [[t.caseRole, c.role], [t.casePlatform, c.platform], [t.caseTools, c.tools]].filter(function (f) { return f[1]; })
       .map(function (f) { return '<div><dt>' + esc(f[0]) + '</dt><dd>' + esc(f[1]) + '</dd></div>'; }).join('');
-    var lists = (c.did ? [{ h: t.caseDid, items: c.did }] : []).concat(c.more || []).map(function (g) {
-      return '<div class="pv-did"><h3>' + esc(g.h) + '</h3><ul>' + g.items.map(function (d) { return '<li>' + esc(d) + '</li>'; }).join('') + '</ul></div>';
-    }).join('');
+    var lists = (c.did ? [{ h: t.caseDid, items: c.did }] : []).concat(c.more || []).map(didList).join('');
     return '<div class="pv-case"><dl class="pv-facts">' + facts + '</dl>' + lists +
       (m.demo ? '<a class="pv-demo" href="' + m.demo + '" target="_blank" rel="noopener">' + esc(t[m.demoLabel || 'liveDemo']) + S.arw('ne') + '</a>' : '') + '</div>';
   }

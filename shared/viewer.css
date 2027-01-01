@@ -41,6 +41,7 @@
 .pv-nums dd { margin: 0; font-size: 28px; line-height: 1.2; font-weight: 700; color: var(--pv-ink, #eee); }
 .pv-nums dt { font-size: 13px; line-height: 1.6; color: var(--pv-muted, #9aa); }
 @media (max-width: 700px) { .pv-nums { grid-template-columns: 1fr 1fr; gap: 16px 14px; } }
+.pv-feat { margin-top: 28px; max-width: 66ch; }
 .pv-case { margin-top: 28px; display: grid; gap: 22px; max-width: 980px; }
 .pv-facts { margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
 .pv-facts div { padding: 14px 16px; border-radius: 14px; background: var(--pv-surface, rgba(255,255,255,.05)); border: 1px solid var(--pv-line, rgba(255,255,255,.12)); }
@@ -58,10 +59,11 @@
   .pv-head { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); column-gap: clamp(40px, 5vw, 80px); align-items: start; }
   .pv-head > * { grid-column: 1; }
   .pv-head .pv-count { justify-self: start; }
-  .pv-head .pv-case { grid-column: 2; grid-row: 1 / span 8; margin-top: 6px; padding: 24px; border-radius: 22px;
+  .pv-head .pv-case { grid-column: 2; grid-row: 1 / span 9; margin-top: 6px; padding: 24px; border-radius: 22px;
     background: var(--pv-surface, rgba(255,255,255,.04)); border: 1px solid var(--pv-line, rgba(255,255,255,.12)); }
   .pv-head .pv-facts { grid-template-columns: 1fr 1fr; }
   .pv-head .pv-facts div { background: transparent; }
+  .pv-head .pv-facts div:last-child:nth-child(odd) { grid-column: 1 / -1; }
 }
 .pv-count { display: inline-flex; margin-top: 22px; padding: 7px 14px; border-radius: 999px; border: 1px solid var(--pv-line, rgba(255,255,255,.12));
   font: 500 12px/1 'Alexandria', system-ui, sans-serif; color: var(--pv-muted, #9aa); }
