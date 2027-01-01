@@ -678,5 +678,157 @@
    "w": 1604,
    "h": 1704
   }
+ ],
+ "tuwaiq": [
+  {
+   "src": "media/tuwaiq/00-cover.webp",
+   "sm": "media/tuwaiq/00-cover-sm.webp",
+   "w": 2400,
+   "h": 1876
+  },
+  {
+   "src": "media/tuwaiq/01-splash.webp",
+   "sm": "media/tuwaiq/01-splash-sm.webp",
+   "w": 900,
+   "h": 1955
+  },
+  {
+   "src": "media/tuwaiq/02-onboarding.webp",
+   "sm": "media/tuwaiq/02-onboarding-sm.webp",
+   "w": 900,
+   "h": 1955
+  },
+  {
+   "src": "media/tuwaiq/03-guest-home.webp",
+   "sm": "media/tuwaiq/03-guest-home-sm.webp",
+   "w": 900,
+   "h": 1955
+  },
+  {
+   "src": "media/tuwaiq/04-apply.webp",
+   "sm": "media/tuwaiq/04-apply-sm.webp",
+   "w": 900,
+   "h": 1955
+  },
+  {
+   "src": "media/tuwaiq/05-track.webp",
+   "sm": "media/tuwaiq/05-track-sm.webp",
+   "w": 900,
+   "h": 1955
+  },
+  {
+   "src": "media/tuwaiq/06-trainee-home.webp",
+   "sm": "media/tuwaiq/06-trainee-home-sm.webp",
+   "w": 900,
+   "h": 1955
+  },
+  {
+   "src": "media/tuwaiq/15-journey-path.webp",
+   "sm": "media/tuwaiq/15-journey-path-sm.webp",
+   "w": 900,
+   "h": 1955
+  },
+  {
+   "src": "media/tuwaiq/16-tasks.webp",
+   "sm": "media/tuwaiq/16-tasks-sm.webp",
+   "w": 900,
+   "h": 1955
+  },
+  {
+   "src": "media/tuwaiq/08-medal.webp",
+   "sm": "media/tuwaiq/08-medal-sm.webp",
+   "w": 900,
+   "h": 1955
+  },
+  {
+   "src": "media/tuwaiq/18-project-card.webp",
+   "sm": "media/tuwaiq/18-project-card-sm.webp",
+   "w": 900,
+   "h": 1955
+  },
+  {
+   "src": "media/tuwaiq/07-gate-pass.webp",
+   "sm": "media/tuwaiq/07-gate-pass-sm.webp",
+   "w": 900,
+   "h": 1955
+  },
+  {
+   "src": "media/tuwaiq/17-attendance.webp",
+   "sm": "media/tuwaiq/17-attendance-sm.webp",
+   "w": 900,
+   "h": 1955
+  },
+  {
+   "src": "media/tuwaiq/14-assistant.webp",
+   "sm": "media/tuwaiq/14-assistant-sm.webp",
+   "w": 900,
+   "h": 1955
+  },
+  {
+   "src": "media/tuwaiq/23-events.webp",
+   "sm": "media/tuwaiq/23-events-sm.webp",
+   "w": 900,
+   "h": 1955
+  },
+  {
+   "src": "media/tuwaiq/20-opportunities.webp",
+   "sm": "media/tuwaiq/20-opportunities-sm.webp",
+   "w": 900,
+   "h": 1955
+  },
+  {
+   "src": "media/tuwaiq/19-certificates.webp",
+   "sm": "media/tuwaiq/19-certificates-sm.webp",
+   "w": 900,
+   "h": 1955
+  },
+  {
+   "src": "media/tuwaiq/13-graduate.webp",
+   "sm": "media/tuwaiq/13-graduate-sm.webp",
+   "w": 900,
+   "h": 1955
+  },
+  {
+   "src": "media/tuwaiq/24-nominate.webp",
+   "sm": "media/tuwaiq/24-nominate-sm.webp",
+   "w": 900,
+   "h": 1955
+  },
+  {
+   "src": "media/tuwaiq/21-junior-home.webp",
+   "sm": "media/tuwaiq/21-junior-home-sm.webp",
+   "w": 900,
+   "h": 1955
+  },
+  {
+   "src": "media/tuwaiq/12-guardian.webp",
+   "sm": "media/tuwaiq/12-guardian-sm.webp",
+   "w": 900,
+   "h": 1955
+  },
+  {
+   "src": "media/tuwaiq/22-parent-approval.webp",
+   "sm": "media/tuwaiq/22-parent-approval-sm.webp",
+   "w": 900,
+   "h": 1955
+  },
+  {
+   "src": "media/tuwaiq/09-trainee-dark.webp",
+   "sm": "media/tuwaiq/09-trainee-dark-sm.webp",
+   "w": 900,
+   "h": 1955
+  },
+  {
+   "src": "media/tuwaiq/10-pass-dark.webp",
+   "sm": "media/tuwaiq/10-pass-dark-sm.webp",
+   "w": 900,
+   "h": 1955
+  },
+  {
+   "src": "media/tuwaiq/11-trainee-en.webp",
+   "sm": "media/tuwaiq/11-trainee-en-sm.webp",
+   "w": 900,
+   "h": 1955
+  }
  ]
 }

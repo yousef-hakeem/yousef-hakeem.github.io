@@ -67,9 +67,12 @@
     closeBtn.querySelector('span').textContent = t.close;
     head.innerHTML =
       '<div class="pv-tag">' + esc(p.tag) + '</div>' +
-      '<h2 class="pv-title">' + esc(p.title) + '</h2>' +
+      '<h2 class="pv-title' + (p.title.length > 16 ? ' is-long' : '') + '">' + esc(p.title) + '</h2>' +
       '<p class="pv-sub">' + esc(p.sub) + '</p>' +
-      '<p class="pv-desc">' + esc(p.desc) + '</p>' + caseBlock(id, t, m) +
+      S.award(p, 'pv-award', p.awardAt) +
+      '<p class="pv-desc">' + esc(p.desc) + '</p>' +
+      (p.nums ? '<dl class="pv-nums">' + p.nums.map(function (n) { return '<div><dt>' + esc(n[1]) + '</dt><dd>' + esc(n[0]) + '</dd></div>'; }).join('') + '</dl>' : '') +
+      caseBlock(id, t, m) +
       '<span class="pv-count">' + imgs.length + ' ' + esc(t.screens) + '</span>';
     list.dataset.kind = m.kind;
     list.innerHTML = imgs.map(function (im, i) {
@@ -103,9 +106,11 @@
     if (!c) return '';
     var facts = [[t.caseRole, c.role], [t.casePlatform, c.platform], [t.caseTools, c.tools]].filter(function (f) { return f[1]; })
       .map(function (f) { return '<div><dt>' + esc(f[0]) + '</dt><dd>' + esc(f[1]) + '</dd></div>'; }).join('');
-    return '<div class="pv-case"><dl class="pv-facts">' + facts + '</dl>' +
-      (c.did ? '<div class="pv-did"><h3>' + esc(t.caseDid) + '</h3><ul>' + c.did.map(function (d) { return '<li>' + esc(d) + '</li>'; }).join('') + '</ul></div>' : '') +
-      (m.demo ? '<a class="pv-demo" href="' + m.demo + '" target="_blank" rel="noopener">' + esc(t.liveDemo) + S.arw('ne') + '</a>' : '') + '</div>';
+    var lists = (c.did ? [{ h: t.caseDid, items: c.did }] : []).concat(c.more || []).map(function (g) {
+      return '<div class="pv-did"><h3>' + esc(g.h) + '</h3><ul>' + g.items.map(function (d) { return '<li>' + esc(d) + '</li>'; }).join('') + '</ul></div>';
+    }).join('');
+    return '<div class="pv-case"><dl class="pv-facts">' + facts + '</dl>' + lists +
+      (m.demo ? '<a class="pv-demo" href="' + m.demo + '" target="_blank" rel="noopener">' + esc(t[m.demoLabel || 'liveDemo']) + S.arw('ne') + '</a>' : '') + '</div>';
   }
 
   function open(id, fromHistory, opts) {

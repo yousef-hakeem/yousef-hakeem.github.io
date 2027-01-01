@@ -37,6 +37,7 @@
   }
   var palId = null;
   var PAL = {
+    tuwaiq: ['#4931af', '#2a1763', '#7a5fd6'],
     scrapbid: ['#c4561f', '#5a2410', '#e0883a'], studybuddy: ['#6d5bd0', '#3b2fa8', '#2a6bf0'], qurrat: ['#1d6b5f', '#b08a35', '#0f5b4f'],
     nusuk: ['#b08a35', '#3a2d12', '#6b5a2a'], wusool: ['#0b7a75', '#0b3f45', '#c9a24a'], dallah: ['#138277', '#062b28', '#1aae9f'], mister: ['#4f6ff0', '#7b5cff', '#2aa8f0'], mindwell: ['#1f6b6e', '#2f8f77', '#155a7a'], saco: ['#c4321f', '#191970', '#8a5a3a']
   };
@@ -98,10 +99,10 @@
       var badge = m.isNew ? '<em class="on-grad">★ ' + esc(t.isNew) + '</em>' : id === 'studybuddy' ? '<em class="on-grad">' + esc(t.featured) + '</em>' : '';
       return '<article class="sc-item" data-proj="' + id + '" data-i="' + i + '" tabindex="0" role="button" aria-label="' + esc(p.title) + '">' +
         '<div class="sc-body"><span class="sc-n">' + pad(i + 1) + ' — ' + pad(S.order.length) + badge + '</span>' +
-        '<p class="sc-tag">' + esc(p.tag) + '</p><h3 class="kufi">' + W(p.title) + '</h3><p class="sc-sub">' + esc(p.sub) + '</p>' +
+        '<p class="sc-tag">' + esc(p.tag) + '</p><h3 class="kufi">' + W(p.title) + '</h3><p class="sc-sub">' + esc(p.sub) + '</p>' + S.award(p, 'sc-award') +
         '<p class="sc-desc">' + esc(p.desc) + '</p>' +
         '<div class="sc-actions"><span class="sc-btn glass">' + esc(t.viewCase) + ' <small>' + window.MEDIA[id].length + '</small><i class="on-grad">' + ICON.arrow + '</i></span>' +
-        (m.demo ? '<a class="sc-demo" href="' + m.demo + '" target="_blank" rel="noopener">' + esc(t.liveDemo) + S.arw('ne') + '</a>' : '') + '</div></div></article>';
+        (m.demo ? '<a class="sc-demo" href="' + m.demo + '" target="_blank" rel="noopener">' + esc(t[m.demoLabel || 'liveDemo']) + S.arw('ne') + '</a>' : '') + '</div></div></article>';
     }).join('');
     var stats = t.stats.map(function (s) {
       var n = parseInt(s[0], 10), suf = s[0].replace(/^\d+/, '');
